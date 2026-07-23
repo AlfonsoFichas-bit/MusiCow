@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "textual": {
+      "source": "johnlarkin1/claude-code-extensions",
+      "sourceType": "github",
+      "skillPath": "skills/textual/SKILL.md",
+      "computedHash": "4c44b933c72940f53f2e0264245bfe25fbc8f1de8ef3ddbc4ddbef6cb7ebdb77"
+    },
+    "textual-tui": {
+      "source": "aperepel/textual-tui-skill",
+      "sourceType": "github",
+      "skillPath": "skill/SKILL.md",
+      "computedHash": "4580ef0be1a208fa03651aa36f027930ddaa6324ed3710dabcdf1c1b76a5ba6f"
+    }
+  }
+}

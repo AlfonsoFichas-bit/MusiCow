@@ -1,0 +1,155 @@
+Screen {
+    background: $surface;
+}
+
+TabbedContent {
+    height: 1fr;
+}
+
+#search-pane {
+    height: 1fr;
+}
+
+#search-input {
+    dock: top;
+    margin: 0 1;
+}
+
+#search-actions {
+    height: 3;
+    dock: top;
+}
+
+#search-actions Button {
+    width: 12;
+    margin: 0 1;
+}
+
+#search-count {
+    height: 1;
+    dock: top;
+    padding: 0 1;
+    color: $text-muted;
+}
+
+#search-scroll {
+    height: 1fr;
+}
+
+#playlist-pane {
+    height: 1fr;
+}
+
+#playlist-count {
+    height: 1;
+    dock: top;
+    padding: 0 1;
+    color: $text-muted;
+}
+
+#playlist-scroll {
+    height: 1fr;
+}
+
+#playlist-controls {
+    height: 3;
+    dock: bottom;
+}
+
+#playlist-controls Button {
+    width: 1fr;
+    margin: 0 1;
+}
+
+#nowplaying-pane {
+    height: 1fr;
+    align: center middle;
+    padding: 1 2;
+}
+
+#now-playing-display {
+    height: 5;
+    width: 100%;
+    text-align: center;
+    content-align: center middle;
+    text-style: bold;
+    padding: 1;
+    background: $surface;
+    border: solid $primary;
+    margin-bottom: 1;
+}
+
+#progress-bar {
+    width: 100%;
+    height: 1;
+    margin: 0 0 1 0;
+}
+
+#player-controls {
+    height: 3;
+    width: 100%;
+    align: center middle;
+    margin: 1 0;
+}
+
+#player-controls Button {
+    width: 12;
+    margin: 0 1;
+}
+
+#volume-row {
+    height: 3;
+    width: 100%;
+    align: center middle;
+    margin: 0 0 1 0;
+}
+
+#vol-label {
+    width: auto;
+    margin: 0 1;
+}
+
+#vol-down {
+    width: 5;
+}
+
+#vol-up {
+    width: 5;
+}
+
+#vol-display {
+    width: 6;
+    text-align: center;
+}
+
+#mode-row {
+    height: 3;
+    width: 100%;
+    align: center middle;
+}
+
+#shuffle-btn {
+    width: 16;
+    margin: 0 1;
+}
+
+#repeat-btn {
+    width: 16;
+    margin: 0 1;
+}
+
+ListView {
+    height: 1fr;
+}
+
+ListItem {
+    padding: 0 1;
+}
+
+ListItem:hover {
+    background: $accent 10%;
+}
+
+ListItem.-active {
+    background: $accent 20%;
+}
